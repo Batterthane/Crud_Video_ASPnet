@@ -1,0 +1,12 @@
+@model Usuario
+<h2>¿Eliminar este usuario?</h2>
+<div class="alert alert-warning">
+    <p><strong>Nombre:</strong> @Model.Nombre</p>
+    <p><strong>Correo:</strong> @Model.Correo</p>
+    <p class="mb-0"><strong>Teléfono:</strong> @Model.Telefono</p>
+</div>
+<form asp-action="Eliminar" method="post">
+    <input type="hidden" name="id" value="@Model.Id" />
+    <button type="submit" class="btn btn-danger">Sí, eliminar</button>
+    <a class="btn btn-secondary" asp-action="Index">Cancelar</a>
+</form>
